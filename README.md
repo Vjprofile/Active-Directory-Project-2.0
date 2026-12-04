@@ -1,5 +1,5 @@
 # Active Directory Project 2.0
-### Windows Domain Monitoring, Splunk Detection and Human-in-the-Loop SOAR Notifications
+A hands-on enterprise security lab demonstrating how Windows domain activity can be monitored, unusual login behaviour identified, and security alerts brought to the attention of an analyst for review.
 
 ## Project Architecture
 
